@@ -1,0 +1,1 @@
+Run ./sysmon and take a terminal screenshot, save as screenshot.png in this folder.
